@@ -1,0 +1,13 @@
+<?php
+@session_start();
+$_SESSION['admin_login']=null;
+$_SESSION['username']=null;
+$_SESSION['Visitor_Login']=null;
+$_SESSION['ic_no']=null;
+$_SESSION['Residents_Login']=null;
+$_SESSION['name']=null;
+$_SESSION['state']=null;
+$_SESSION['gender']=null;
+$_SESSION['category']=null;
+header("Location:index.php")
+?>
